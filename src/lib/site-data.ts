@@ -256,6 +256,33 @@ export const galleryImages: GalleryImage[] = [
     alt: "Group of young outreach volunteers in reflector vests standing along a town street",
     orientation: "landscape",
   },
+  {
+    id: "g-006",
+    url: photos.outreach6,
+    caption: "Proclaiming Christ at the roundabout",
+    context: "Street storming, Gulu town",
+    category: "Street Evangelism",
+    alt: "Evangelist in a pink blazer gesturing while preaching beside a grassy town roundabout",
+    orientation: "portrait",
+  },
+  {
+    id: "g-007",
+    url: photos.outreach7,
+    caption: "Carrying joy into the streets",
+    context: "Town center outreach, Gulu",
+    category: "Street Evangelism",
+    alt: "Smiling evangelist in a pink blazer walking along a sunlit town street during outreach",
+    orientation: "portrait",
+  },
+  {
+    id: "g-008",
+    url: photos.outreach8,
+    caption: "Sharing the gospel in a tuk-tuk",
+    context: "Transit evangelism, Gulu",
+    category: "Street Evangelism",
+    alt: "Two men seated inside a green tuk-tuk parked along a town street while sharing the gospel",
+    orientation: "landscape",
+  },
 ];
 
 export const galleryCategories: GalleryCategory[] = [
